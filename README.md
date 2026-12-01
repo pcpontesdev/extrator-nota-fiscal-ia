@@ -93,4 +93,4 @@ Esta é uma versão simplificada e genérica de uma ferramenta que uso no trabal
 
 ---
 
-Made by / Feito por [Pedro Miguel de Carvalho Pontes](https://www.linkedin.com/in/pedro-miguel-de-carvalho-pontes)
+Made by / Feito por [Pedro Miguel de Carvalho Pontes](https://www.linkedin.com/in/pedro-miguel-de-carvalho-pontes-77b48442b/)
